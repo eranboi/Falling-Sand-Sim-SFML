@@ -1,0 +1,22 @@
+# Visual Studio önbellek ve kullanýcý ayarlarý
+.vs/
+*.user
+*.suo
+*.opensdf
+*.sdf
+
+# Derleme çýktýlarý (Exe ve obj dosyalarý)
+x64/
+Debug/
+Release/
+bin/
+obj/
+
+# SFML ve diðer kütüphaneler (Klasör adýn neyse onu yaz)
+SFML-2.6.1/
+SFML/
+dependencies/
+
+# Windows gereksizleri
+Thumbs.db
+Desktop.ini
