@@ -2,6 +2,8 @@
 
 A high-performance cellular automata physics simulation built with **Modern C++** and **SFML 3.0**. Beyond standard particle physics, this project implements a thermodynamic system simulating heat transfer, conductivity, and phase transitions between states of matter.
 
+![Demo GIF](Media/gameplay_demo.gif)
+
 ## Technical Highlights
 
 ### 1. Thermodynamic System & Heat Transfer
